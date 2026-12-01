@@ -289,7 +289,13 @@ export class ComandoApi {
     this.nfse = {
       list:   (params, opts) => g.get(`/nfse${qs(params)}`, opts),
       get:    (id, opts) => g.get(`/nfse/${id}`, opts),
-      emit:   (invoiceId, opts) => g.post("/nfse", { invoice_id: invoiceId }, opts),
+      // args opcionais: { competencia: "AAAA-MM-DD", discriminacao }. emit(id, opts) antigo continua valendo.
+      emit:   (invoiceId, args, opts) => {
+        const ehOpts = args && !("competencia" in args) && !("discriminacao" in args) &&
+          Object.keys(args).some((k) => ["idempotencyKey", "companyId", "raw", "body"].includes(k));
+        if (ehOpts) return g.post("/nfse", { invoice_id: invoiceId }, args);
+        return g.post("/nfse", { invoice_id: invoiceId, ...(args ?? {}) }, opts);
+      },
       cancel: (id, { motivo, justificativa }, opts) => g.patch(`/nfse/${id}/cancel`, { motivo, justificativa }, opts),
       sync:   (id, opts) => g.post(`/nfse/${id}/sync`, {}, opts),
       files:  (id, opts) => g.get(`/nfse/${id}/files`, opts),

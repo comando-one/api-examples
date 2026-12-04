@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo-comando.png" alt="Comando.One" width="360">
+  <img src="assets/logo-comando.png" alt="Comando1" width="360">
 </p>
 
 <h1 align="center">Exemplos da API Pública</h1>
@@ -24,7 +24,7 @@ NFS-e, relatórios e agentes de IA. Cada demo é **auto-contido**, em JavaScript
 
 ## Começo rápido
 
-1. No app Comando.One, entre numa **empresa de teste**.
+1. No app Comando1, entre numa **empresa de teste**.
 2. **Configurações → API Keys** → criar uma chave `cmd_live_…` com os scopes desejados
    (os demos usam vários: `customers`, `suppliers`, `services`, `expenses`,
    `purchase_invoices`, `proposals`, `contracts`, `invoices`, `finance`, e
@@ -180,7 +180,7 @@ não tem usuário.
 
 ## MCP — agentes de IA operando o ERP
 
-Duas formas de conectar uma IA ao Comando.One:
+Duas formas de conectar uma IA ao Comando1:
 
 - **Local (stdio)** — pacote [`@comando.one/mcp-server`](https://www.npmjs.com/package/@comando.one/mcp-server)
   no `claude_desktop_config.json` (`command: npx -y @comando.one/mcp-server`).

@@ -1,5 +1,5 @@
 /**
- * Receiver de webhooks do Comando.One (zero dependências, Node 18+).
+ * Receiver de webhooks do Comando1 (zero dependências, Node 18+).
  *
  * - POST /webhook  → recebe os eventos (charge.*, payout.*), valida a assinatura
  *   HMAC-SHA256 do header `x-signature` e guarda em memória.
@@ -38,7 +38,7 @@ function readBody(req) {
 }
 
 const PAGE = `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"/>
-<title>Webhook Receiver — Comando.One</title>
+<title>Webhook Receiver — Comando1</title>
 <style>
  body{margin:0;background:#0b1120;color:#e2e8f0;font:14px/1.5 ui-sans-serif,system-ui}
  .wrap{max-width:820px;margin:0 auto;padding:28px 20px}

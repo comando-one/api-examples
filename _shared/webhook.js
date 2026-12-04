@@ -1,5 +1,5 @@
 /**
- * Verificação de assinatura de webhook do Comando.One (HMAC-SHA256).
+ * Verificação de assinatura de webhook do Comando1 (HMAC-SHA256).
  * A API assina o corpo bruto e envia em `x-signature`. Use o `secret` mostrado
  * na criação do webhook (PUT /v1/webhooks/payments).
  *

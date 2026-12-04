@@ -1,5 +1,5 @@
 /**
- * Chatbot do Comando.One — front-end estático.
+ * Chatbot do Comando1 — front-end estático.
  * Conversa via SSE com o backend `api.comando.one/mcp-chat`, que roda o loop do
  * Gemini consumindo o MCP remoto (`api.comando.one/mcp`). O navegador só guarda a
  * chave da API (cmd_live_…); a chave do Gemini fica no servidor.
@@ -57,7 +57,7 @@ els.connect.addEventListener("click", async () => {
     if (data.error || !data.result) throw new Error(data.error?.message || "Falha ao listar ferramentas.");
     setStatus(`✓ Conectado · ${data.result.tools.length} ferramentas disponíveis`);
     enableChat(true);
-    if (!history.length) addBot("Olá! Sou o assistente do Comando.One. Posso consultar e operar seu ERP. O que você precisa?");
+    if (!history.length) addBot("Olá! Sou o assistente do Comando1. Posso consultar e operar seu ERP. O que você precisa?");
   } catch (err) {
     setStatus(`Erro: ${err.message}`, true);
   } finally {

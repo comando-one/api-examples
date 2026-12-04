@@ -1,5 +1,5 @@
 /**
- * SDK JS da API pública do Comando.One.
+ * SDK JS da API pública do Comando1.
  * ESM puro, sem dependências — funciona no navegador e no Node 18+ (fetch nativo).
  *
  *   import { ComandoApi } from "../_shared/comando-api.js";

@@ -1,6 +1,6 @@
 # mcp-chat — chat de IA que opera o ERP via MCP
 
-Um "chatzinho" de terminal onde você conversa em português e o **Gemini** decide quando chamar as ferramentas do **[`@comando.one/mcp-server`](https://www.npmjs.com/package/@comando.one/mcp-server)**, que executa ações reais na API do Comando.One.
+Um "chatzinho" de terminal onde você conversa em português e o **Gemini** decide quando chamar as ferramentas do **[`@comando.one/mcp-server`](https://www.npmjs.com/package/@comando.one/mcp-server)**, que executa ações reais na API do Comando1.
 
 ```
 você › quantos clientes eu tenho?

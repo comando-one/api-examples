@@ -1,5 +1,5 @@
 /**
- * Chatzinho IA para o Comando.One — Gemini + MCP server.
+ * Chatzinho IA para o Comando1 — Gemini + MCP server.
  *
  *   GEMINI_API_KEY=... COMANDO_API_KEY=cmd_live_... node mcp-chat/chat.mjs
  *
@@ -68,7 +68,7 @@ function resolveMcpCommand() {
   return { command: "npx", args: ["-y", "@comando.one/mcp-server"] };
 }
 
-const SYSTEM_PROMPT = `Você é o assistente do Comando.One, um ERP brasileiro para empresas de serviço.
+const SYSTEM_PROMPT = `Você é o assistente do Comando1, um ERP brasileiro para empresas de serviço.
 Você opera o ERP da empresa do usuário através das ferramentas (tools) disponíveis, que chamam a API real.
 
 Regras:

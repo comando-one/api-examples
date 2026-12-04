@@ -1,6 +1,6 @@
 /**
  * Lógica do checkout fake — usa o SDK para transformar um carrinho em uma
- * fatura + cobrança (Pix/boleto) reais na API do Comando.One.
+ * fatura + cobrança (Pix/boleto) reais na API do Comando1.
  *
  * Reutilizável no navegador (index.html) e em Node (para testes).
  *

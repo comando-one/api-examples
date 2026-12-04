@@ -1,4 +1,4 @@
-# Guia de Webhooks — Comando.One API
+# Guia de Webhooks — Comando1 API
 
 Webhooks notificam o seu sistema quando algo acontece na conta (pagamentos,
 faturas, propostas, etc.). São **por empresa** (você pode ter vários, cada um

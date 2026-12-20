@@ -218,6 +218,13 @@ export class ComandoApi {
       createCardSession: (data, opts) => g.post("/card-sessions", data, opts),
     };
 
+    // Agenda de recebíveis: o cartão vendido que o banco ainda não liberou — taxa (fee), líquido
+    // (net_amount) e data (settlement_date), ao vivo no C6 Pay e na Pagar.me. Sem paginação.
+    // Filtros: { provider: "c6bank" | "pagarme", charge_id, invoice_id }.
+    this.receivables = {
+      list: (params, opts) => g.get(`/receivables${qs(params)}`, opts),
+    };
+
     this.payouts = {
       list:   (params, opts) => g.get(`/payouts${qs(params)}`, opts),
       listAll:(params, opts) => g.listAll("/payouts", params, opts),

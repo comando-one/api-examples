@@ -158,7 +158,7 @@ documento fiscal real. Para ensaiar sem gerar documento, exercite os caminhos qu
 `contracts` (+ `pause`/`resume`, `generateInvoices`, reajustes: `readjustments`/`applyReadjustment`/`readjustmentsDue`/`revertReadjustment`, Pix Automático: `pixAutomatico`/`pixAutomaticoLink`).
 
 **Financeiro** — `invoices` (+ `update`/`cancel`/`delete`/`send`/`setAutoSend`, parcelas: `listCharges`/`settleCharge`/`listChargePayments`/`reverseChargePayment`) · `purchaseInvoices` (+ `cancel`/`delete`/`pay`) ·
-`expenses` · `charges` (+ `cancel`/`refund`/`confirm`/`pdf`, cartão do C6: `createCardSession`) · `payouts` (+ `cancel`/`sync`) ·
+`expenses` · `charges` (+ `cancel`/`refund`/`confirm`/`pdf`, cartão do C6: `createCardSession`) · `receivables` (agenda do cartão a liberar: taxa, líquido, data) · `payouts` (+ `cancel`/`sync`) ·
 `split` (`rules`/`executions`/`items`) · `parcerias` (+ `lancamentos`/`retiradas` com `createLote`/`sugestao`/`vinculos` com `previa`/`antecipar`, `updateParticipantes`/`updateSaldoInicial`/`empresas`/`compensacoes`/`solicitacoesRetirada`/`prestacaoDeContas`) · `finance` (`ledger`/`natures`/`createMovement`/`deleteMovement`) ·
 `costCenters` · `bankAccounts` · `marketIndices`.
 

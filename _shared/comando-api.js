@@ -133,6 +133,11 @@ export class ComandoApi {
         update: (cid, kid, data, opts) => g.patch(`/customers/${cid}/contacts/${kid}`, data, opts),
         delete: (cid, kid, opts) => g.delete(`/customers/${cid}/contacts/${kid}`, opts),
       },
+      // Cartões salvos (C6 e Pagar.me): só exibição, nunca o número.
+      cards: {
+        list:   (cid, opts) => g.get(`/customers/${cid}/cards`, opts),
+        delete: (cid, cardId, opts) => g.delete(`/customers/${cid}/cards/${cardId}`, opts),
+      },
     };
 
     this.suppliers = {
@@ -208,6 +213,9 @@ export class ComandoApi {
       refund: (id, opts) => g.post(`/charges/${id}/refund`, undefined, opts),
       pdf:    (id, opts) => g.get(`/charges/${id}/pdf`, opts), // 202 + retry_after_seconds enquanto o banco processa
       confirm: (id, opts) => g.post(`/charges/${id}/confirm`, undefined, opts), // Pix estático: marca pago + dispara charge.paid
+      // Cartão do C6: sessão aberta NO SERVIDOR; o navegador cifra o cartão com o SDK do C6 e o hash volta em
+      // charges.create({ method: "credit_card", card: { session_id, card_hash, save } }). Ou card_id (cartão salvo).
+      createCardSession: (data, opts) => g.post("/card-sessions", data, opts),
     };
 
     this.payouts = {
